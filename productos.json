@@ -1,0 +1,8 @@
+[
+  { "id": 1, "titulo": "Mis 15", "categoria": "15 años", "descripcion": "Hacé de tu fiesta de 15 la más inolvidable junto a tus seres queridos.", "precio": 850000, "imagen": "./assts/img/15anios.webp", "alt": "Fiesta de 15 años en el salón Palmaar" },
+  { "id": 2, "titulo": "Tu gran boda", "categoria": "Casamiento", "descripcion": "Sellá tu amor con nosotros, rodeado de tu familia y amigos.", "precio": 1200000, "imagen": "./assts/img/boda.jpg", "alt": "Pareja de novios celebrando su casamiento" },
+  { "id": 3, "titulo": "Festejá tu cumple", "categoria": "Cumpleaños", "descripcion": "Celebrá tu día especial con nosotros, tenemos todo para que te diviertas.", "precio": 450000, "imagen": "./assts/img/cumpleaños.png", "alt": "Mesa de cumpleaños con torta y decoración" },
+  { "id": 4, "titulo": "Fiesta infantil", "categoria": "Infantiles", "descripcion": "Un espacio seguro y colorido para que los más chicos disfruten a lo grande.", "precio": 380000, "imagen": "./assts/img/cumple.jpg", "alt": "Salón decorado para una fiesta infantil" },
+  { "id": 5, "titulo": "Comunión y Bautismo", "categoria": "Familiares", "descripcion": "Reuní a toda la familia en un día muy importante, con todo resuelto.", "precio": 420000, "imagen": "./assts/img/comunion.png", "alt": "Salón preparado para una celebración familiar" },
+  { "id": 6, "titulo": "Evento social", "categoria": "Eventos", "descripcion": "Reuniones, aniversarios o despedidas: el salón es tuyo toda la noche.", "precio": 500000, "imagen": "./assts/img/evento.png", "alt": "Fachada del salón Palmaar Eventos de noche" }
+]
